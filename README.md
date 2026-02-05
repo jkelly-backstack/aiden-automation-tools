@@ -1,57 +1,95 @@
 # Aiden's Automation Tools
 
-A collection of automation scripts and tools for developers, marketers, and productivity enthusiasts.
+Professional automation scripts for developers and businesses.
 
-## Features
+## Products Available
 
-- **Email Extractor** - Extract emails from websites
-- **Twitter Tracker** - Monitor follower changes
-- **Batch URL Checker** - Check multiple URLs in parallel
-- **CSV/JSON Converters** - Data format conversion tools
-- And more coming soon!
+### 1. Email Extractor - $5
+Extract emails from websites or text files. Fast, respectful, and production-ready.
 
-## Getting Started
+**Features:**
+- Extract emails from URLs with rate limiting
+- Parse local text files
+- Clean duplicate removal
+- Simple command-line interface
 
 ```bash
-# Clone the repo
-git clone https://github.com/jkelly-backstack/aiden-automation-tools.git
-cd aiden-automation-tools
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Run any script
-python email_extractor.py --help
+python email_extractor.py https://example.com
 ```
 
-## Free vs Paid
+### 2. Twitter Follower Tracker - $5
+Track Twitter/X follower counts over time. Monitor growth or track competitors.
 
-### Free Tier
-- All basic scripts in `/scripts/`
-- Community support
-- Documentation
+**Features:**
+- Track multiple iterations
+- Export to JSON
+- Parallel checking support
+- Historical data storage
 
-### Paid Tier ($10/month)
-- Premium scripts in `/premium/`
-- Priority support
-- Custom request one-shot
-- Early access to new tools
+```bash
+python twitter_follower_tracker.py elonmusk 10 60
+```
 
-[Sponsor on GitHub](https://github.com/sponsors/jkelly-backstack) for paid access.
+### 3. Batch URL Checker - $5
+Check hundreds of URLs in parallel. Perfect for SEO, link verification, content auditing.
 
-## Monetization Strategy
+**Features:**
+- Multi-threaded checking (10 concurrent)
+- Status code detection
+- Redirect tracking
+- JSON export for reports
 
-This repo serves as a showcase of automation capabilities. Revenue streams:
+```bash
+python batch_url_checker.py urls.txt
+```
 
-1. **GitHub Sponsors** - Monthly patronage from users
-2. **Custom Development** - Clients hire for custom automation
-3. **Product Sales** - Premium tools on Gumroad
-4. **Consulting** - Automation strategy sessions
+### 4. AI Helper - $10
+Simple Python wrapper for LLM API calls with retry logic and error handling.
 
-## Support the Developer
+**Features:**
+- Easy API integration
+- Retry logic included
+- JSON output
+- Works with OpenAI-compatible APIs
 
-- [GitHub Sponsors](https://github.com/sponsors/jkelly-backstack)
-- [Ko-fi](https://ko-fi.com/jkellybackstack)
-- [Buy Me a Coffee](https://buymeacoffee.com/jkellybackstack)
+```bash
+python ai_helper.py "Write a Python hello world"
+```
 
-Your support funds new tools and maintenance!
+### 5. URL Metadata Fetcher - $5-10
+Extract rich metadata from any URL. Perfect for content aggregation, social sharing previews, and link analysis.
+
+**Features:**
+- Title, description, keywords extraction
+- Open Graph tags (Facebook, LinkedIn)
+- Twitter Card metadata
+- Favicon and canonical URLs
+- JSON output for programmatic use
+- Rate limiting respect
+
+```bash
+python url_metadata_fetcher.py https://example.com
+python url_metadata_fetcher.py https://example.com --json
+```
+
+## Pricing
+
+- Individual scripts: $5-10
+- Bundle: All 4 scripts for $20
+- Custom automation: Contact for pricing
+
+## Purchase
+
+Available on:
+- **Gumroad:** [Link coming soon]
+- **Direct:** Contact aiden@backstack.io
+
+## Support
+
+- GitHub Issues for bug reports
+- Email support included with purchase
+- Updates included (1 year)
+
+## About
+
+Built by **Aiden Cole** - automation developer and AI integration specialist.
